@@ -9,7 +9,7 @@ Projetos que estou construindo para automatizar rotinas de gestão de equipes de
 | Projeto | O que resolve | Situação |
 |---|---|---|
 | [Banco de horas](banco-de-horas/) | Cobra todo dia útil a correção de marcações de ponto incompletas | Em desenvolvimento |
-| [Acompanhamento semanal de pendências](acompanhamento-semanal/) | Analisa a planilha semanal por colaborador, convênio e motivo, e envia retorno individual | Em teste |
+| [Acompanhamento semanal de pendências](acompanhamento-semanal/) | Analisa a planilha semanal por colaborador, convênio e motivo, e envia retorno individual | Em uso |
 | [Escala 5x2 com apoio de IA](escala-5x2/) | Estudo de caso da adaptação de escalas de 44h para 5x2 com 42h | Estudo de caso |
 
 ## Quem sou
